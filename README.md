@@ -1,4 +1,27 @@
-## Hi there 👋
+# Hi, I'm Anuar 👋
+
+Computer Systems Engineering student focused on Artificial Intelligence.
+
+## 🧠 Areas of Interest
+
+* Large Language Models (LLMs)
+* Computer Vision
+* Natural Language Processing (NLP)
+
+## 🚀 Featured Projects
+
+* Facial Recognition System (98.6% accuracy)
+* Public Transport Chatbot (Custom NER, 0.99 F1-score)
+* Multimodal Generative AI (Mistral 7B fine-tuning)
+
+## 🛠 Tech Stack
+
+Python | PyTorch | TensorFlow | Hugging Face | OpenCV | spaCy
+
+## 📫 Contact
+
+* LinkedIn: https://linkedin.com/in/adlvm
+* Email: [anuarvm20@gmail.com](mailto:anuarvm20@gmail.com)
 
 <!--
 **DLaVegaA/DLaVegaA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
